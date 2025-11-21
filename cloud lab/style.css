@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f1113;
+  color: #ddd;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: #111820;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.page-title {
+  padding: 20px 25px;
+  font-size: 22px;
+  color: #fff;
+}
+
+/* GALLERY – BIG THUMBNAILS */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 22px;
+  padding: 20px 30px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  background: #131a22;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.item:hover {
+  background: #1c2631;
+}
+
+/* BIGGER IMAGES */
+.item img {
+  width: 85px;       /* bigger */
+  height: 85px;      /* bigger */
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.item span {
+  font-size: 18px;
+  color: #e5ecf2;
+  font-weight: 500;
+}
+.about {
+  padding: 25px 30px;
+  background: #131a22;
+  margin: 20px 30px;
+  border-radius: 10px;
+  color: #e5ecf2;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  animation: fadeUp 0.8s ease;
+}
+
+.about h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.about p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
